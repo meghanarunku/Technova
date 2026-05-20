@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova 2026 - Events</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <nav>
+        <h1>TechNova 2026</h1>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
+
+    <section class="container">
+        <h2>Event Details</h2>
+
+        <table>
+            <tr>
+                <th>Event ID</th>
+                <th>Name</th>
+                <th>Category</th>
+                <th>Date/Time</th>
+                <th>Venue</th>
+                <th>Fee</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>E101</td>
+                <td>Hackathon</td>
+                <td>Coding</td>
+                <td>15 Mar 2026, 10:00 AM</td>
+                <td>Lab 1</td>
+                <td>₹200</td>
+                <td>Open</td>
+            </tr>
+
+            <tr>
+                <td>E102</td>
+                <td>Quiz Competition</td>
+                <td>Technical Quiz</td>
+                <td>16 Mar 2026, 11:00 AM</td>
+                <td>Seminar Hall</td>
+                <td>₹100</td>
+                <td>Open</td>
+            </tr>
+
+            <tr>
+                <td>E103</td>
+                <td>Robotics Challenge</td>
+                <td>Hardware</td>
+                <td>17 Mar 2026, 09:00 AM</td>
+                <td>Lab 2</td>
+                <td>₹300</td>
+                <td>Closed</td>
+            </tr>
+
+            <tr>
+                <td>E104</td>
+                <td>Web Design</td>
+                <td>Design</td>
+                <td>18 Mar 2026, 01:00 PM</td>
+                <td>Lab 3</td>
+                <td>₹150</td>
+                <td>Open</td>
+            </tr>
+
+            <tr>
+                <td>E105</td>
+                <td>Paper Presentation</td>
+                <td>Research</td>
+                <td>19 Mar 2026, 02:00 PM</td>
+                <td>Conference Hall</td>
+                <td>₹100</td>
+                <td>Open</td>
+            </tr>
+        </table>
+
+        <h2>Event Registration</h2>
+
+        <form id="registrationForm">
+
+            <input type="text" id="studentName" placeholder="Enter Student Name">
+
+            <input type="email" id="email" placeholder="Enter Email">
+
+            <input type="text" id="mobile" placeholder="Enter Mobile Number">
+
+            <input type="text" id="regNumber" placeholder="Enter Register Number">
+
+            <select id="eventSelect">
+                <option value="">Select Event</option>
+                <option value="Hackathon">Hackathon</option>
+                <option value="Quiz Competition">Quiz Competition</option>
+                <option value="Robotics Challenge">Robotics Challenge</option>
+                <option value="Web Design">Web Design</option>
+                <option value="Paper Presentation">Paper Presentation</option>
+            </select>
+
+            <select id="participationType">
+                <option value="">Participation Type</option>
+                <option value="Individual">Individual</option>
+                <option value="Team">Team</option>
+            </select>
+
+            <input type="text" id="teamName" placeholder="Enter Team Name">
+
+            <input type="number" id="teamSize" placeholder="Enter Team Size">
+
+            <button type="submit">Register</button>
+
+            <p id="regMessage"></p>
+        </form>
+
+     
+        <div class="card">
+            <h3>Total Registrations: <span id="registrationCount">0</span></h3>
+        </div>
+
+    
+        <div id="participantList"></div>
+
+    </section>
+
+
+    <footer>
+        <p>Contact: technova2026@college.edu | Phone: 9876543210</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

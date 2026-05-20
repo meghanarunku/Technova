@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova 2026 - Home</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #d8c0b4;
+            text-align: center;
+        }
+
+       
+        header {
+            background: #7b6679;
+            color: white;
+            padding: 20px;
+        }
+
+        header h1 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        nav button {
+            background: #b57b7b;
+            border: none;
+            color: white;
+            padding: 12px 25px;
+            margin: 5px;
+            border-radius: 8px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        nav button:hover {
+            background: #9b6666;
+        }
+
+        
+        .banner {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .banner img {
+            width: 100%;
+            height: auto;     
+            display: block;
+            object-fit: contain;
+        }
+
+        
+        .content-box {
+            background: #f5f5f5;
+            width: 70%;
+            margin: 40px auto;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .content-box h2 {
+            font-size: 38px;
+            margin-bottom: 20px;
+            color: #444;
+        }
+
+        .content-box p {
+            font-size: 26px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .content-box h3 {
+            font-size: 32px;
+            margin: 20px 0;
+        }
+
+        .content-box ul {
+            font-size: 26px;
+            line-height: 1.8;
+            text-align: center;
+            list-style-position: inside;
+        }
+
+      
+        .datetime-box {
+            margin-top: 30px;
+            padding: 20px;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+
+        .datetime-box h3 {
+            color: #8c6a6a;
+            margin-bottom: 15px;
+        }
+
+        #datetime {
+            font-size: 28px;
+            font-weight: bold;
+            color: #333;
+        }
+
+    </style>
+</head>
+<body>
+
+    
+    <header>
+        <h1>TechNova 2026</h1>
+    
+        <nav>
+            <button onclick="window.location.href='index.html'">Home</button>
+            <button onclick="window.location.href='events.html'">Events</button>
+            <button onclick="window.location.href='feedback.html'">Feedback</button>
+        </nav>
+    </header>
+
+    
+    <div class="banner">
+        <img src="header.jpg" alt="TechNova Banner">
+    </div>
+
+  
+    <div class="content-box">
+        <h2>Welcome to TechNova 2026</h2>
+        <p>
+            TechNova 2026 is a technical fest where students can showcase innovation,
+            participate in competitions, and explore new technologies.
+        </p>
+
+        <h3>Announcements</h3>
+        <ul>
+            <li>Registrations open now!</li>
+            <li>Hackathon starts on March 15, 2026</li>
+            <li>Certificates for all participants</li>
+        </ul>
+
+      
+        <div class="datetime-box">
+            <h3>Current Date & Time</h3>
+            <p id="datetime"></p>
+        </div>
+    </div>
+
+    <script>
+        function updateDateTime() {
+            const now = new Date();
+
+            const options = {
+                weekday: 'long',
+                year: 'numeric',
+                month: 'long',
+                day: 'numeric'
+            };
+
+            const date = now.toLocaleDateString('en-US', options);
+            const time = now.toLocaleTimeString('en-US');
+
+            document.getElementById("datetime").innerHTML =
+                date + "<br>" + time;
+        }
+
+        updateDateTime();            
+        setInterval(updateDateTime, 1000);  
+    </script>
+
+</body>
+</html>

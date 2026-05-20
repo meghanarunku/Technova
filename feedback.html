@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova 2026 - Feedback</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ 
+    <nav>
+        <h1>TechNova 2026</h1>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
+
+    <section class="container">
+        <h2>Feedback Form</h2>
+
+        <form id="feedbackForm">
+
+            <input type="text" id="name" placeholder="Enter Your Name">
+
+            <input type="email" id="email" placeholder="Enter Your Email">
+
+            <select id="event">
+                <option value="">Select Event</option>
+                <option value="Hackathon">Hackathon</option>
+                <option value="Quiz Competition">Quiz Competition</option>
+                <option value="Robotics Challenge">Robotics Challenge</option>
+                <option value="Web Design">Web Design</option>
+                <option value="Paper Presentation">Paper Presentation</option>
+            </select>
+
+            <label>Rate the Event:</label>
+            <select id="rating">
+                <option value="">Select Rating</option>
+                <option value="1">1 - Poor</option>
+                <option value="2">2 - Average</option>
+                <option value="3">3 - Good</option>
+                <option value="4">4 - Very Good</option>
+                <option value="5">5 - Excellent</option>
+            </select>
+
+            <textarea id="comments" rows="5" placeholder="Enter your feedback"></textarea>
+
+            <button type="submit">Submit Feedback</button>
+
+            <p id="feedbackMessage"></p>
+        </form>
+
+        
+        <div class="card">
+            <h3>Total Feedback Submitted: <span id="feedbackCount">0</span></h3>
+        </div>
+
+        <div id="feedbackList"></div>
+
+    </section>
+
+
+    <footer>
+        <p>Contact: technova2026@college.edu | Phone: 9876543210</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
